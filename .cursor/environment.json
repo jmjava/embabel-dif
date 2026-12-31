@@ -1,4 +1,4 @@
 {
-  "install": "bash .cursor/install.sh",
-  "start": "bash .cursor/start.sh"
+  "install": "[ ! -d '/agent/repos/embabel-dif' ] || cd '/agent/repos/embabel-dif' || exit $?\nbash .cursor/install.sh",
+  "start": "[ ! -d '/agent/repos/embabel-dif' ] || cd '/agent/repos/embabel-dif' || exit $?\nbash .cursor/start.sh"
 }
